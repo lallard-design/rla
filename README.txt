@@ -1,4 +1,4 @@
-LARA ALLARD PORTFOLIO • v1.1
+LARA ALLARD PORTFOLIO • v1.2
 
 START
 Unzip the folder and open index.html, or upload the folder's contents to any static host
@@ -13,6 +13,8 @@ feather/ masstransit/ music/  UX case studies
 feather/workbench/            Working Feather Workbench (offline app: index.html, data.json, images/)
 step-into-reading.html        UX case study
 public-health.html            UX case study
+lesson-case-study.html        Case study for the service report lesson
+start-here-case-study.html    Case study for the Start here guide
 other-work.html               Graphic design gallery
 aviation.html                 Aviation Dispatch research sample (original copy, new template)
 
