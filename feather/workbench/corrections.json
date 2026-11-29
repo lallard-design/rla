@@ -1,0 +1,32 @@
+{
+  "version": "1.0.1",
+  "approvedBy": "Geoff",
+  "date": "2026-11-29",
+  "changes": [
+    {
+      "scan": "60878",
+      "field": "sex",
+      "before": "Femlae",
+      "after": "Female"
+    },
+    {
+      "scan": "61359",
+      "field": "age",
+      "before": "Unkown",
+      "after": "Unknown"
+    },
+    {
+      "scan": "60918",
+      "field": "age",
+      "before": "Audlt",
+      "after": "Adult"
+    },
+    {
+      "scan": "61472",
+      "field": "type",
+      "before": "Secondary",
+      "after": "Secondaries"
+    }
+  ],
+  "sourcePolicy": "Original source exports and rawAge/rawSex remain unchanged."
+}
